@@ -2,7 +2,7 @@
 
 Peta offline ringan untuk head unit mobil murah (RAM kecil). Kode sumber: FaraCrea/TinyMapsOffline.
 
-Unduh APK di folder `apk/` (terbaru: `TinyMaps-v0.3.0.apk`, 662 KB).
+Unduh APK di folder `apk/` (terbaru: `TinyMaps-v0.4.0.apk`, 687 KB).
 APK ditandatangani kunci debug, jadi hapus (uninstall) versi lama dulu sebelum memasang versi baru.
 
 ## Cara pakai singkat
@@ -17,6 +17,7 @@ APK ditandatangani kunci debug, jadi hapus (uninstall) versi lama dulu sebelum m
 - Mesin rute: BRouter (MIT). Data rute dari OSM (ODbL).
 
 ## Riwayat
+- v0.4.0: tampilan kartu untuk cari dan tempat, jenis tempat jelas (Masjid, Gereja, Pura, Candi…), kompas dan putar peta dua jari, tombol Tampilan, mode malam ikut matahari, peta siang lembut, chip RAM opsional, perbaikan suara (tes suara, pilihan jalur suara), bip lewat batas kecepatan.
 - v0.3.0: navigasi belok demi belok offline (motor/mobil), suara panduan, hitung ulang rute, cari tempat/jalan dan kategori terdekat offline, batas kecepatan, zoom otomatis, cek pembaruan.
 - v0.2.0: peta tidak lagi putih saat RAM menipis, tema TinyMaps Lite (lebih ringan), tombol kompas untuk peta ikut arah jalan.
 - v0.1.0: versi uji pertama.
