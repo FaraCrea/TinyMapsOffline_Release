@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.6.1",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.1.apk",
-  "sha256": "a21503bd48d38aa1a753bd781bfa7ffa2cef13fff60cc0d17edcf4b18cae7473",
-  "size": 1323133,
-  "notes": "Tombol dan menu lebih besar (bisa diatur), rute memakai tol saat diizinkan, zoom lebih ringan, teks kalkulasi rute, rekaman suara dibaca langsung dari APK."
+  "versionCode": 11,
+  "versionName": "0.6.2",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.2.apk",
+  "sha256": "7df3258424fb5b254009719eeb20a73406a491e05317666e0306e9f5fd59d6e0",
+  "size": 1324693,
+  "notes": "Perjalanan jauh menampilkan pilihan lewat tol atau tanpa tol, peringatan sebelum jalan, zoom lebih hemat RAM di head unit 1 GB, catatan penutupan tidak normal di Tentang."
 }
