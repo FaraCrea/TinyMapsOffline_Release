@@ -1,0 +1,51 @@
+name: search-index
+
+# Builds the offline search indexes (*.tmix) from Mapsforge maps and publishes them
+# as assets of the "data" release, where the app downloads them.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 3 * *'
+  push:
+    paths: ['.github/workflows/index.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: FaraCrea/TinyMapsOffline
+          ref: feat/v0.4-ui
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Build indexes
+        run: |
+          set -e
+          mkdir -p lib out classes
+          for a in mapsforge-core mapsforge-map mapsforge-map-reader; do
+            curl -fsSL -o lib/$a.jar https://repo1.maven.org/maven2/org/mapsforge/$a/0.25.0/$a-0.25.0.jar
+          done
+          javac -encoding UTF-8 -cp 'lib/*' -d classes tools/index/BuildIndex.java
+          for r in maluku papua kalimantan sulawesi nusa-tenggara sumatra java; do
+            curl -fsSL --retry 5 -o r.map https://ftp-stud.hs-esslingen.de/pub/Mirrors/download.mapsforge.org/maps/v5/asia/indonesia/$r.map
+            java -Xmx4g -cp 'lib/*:classes' BuildIndex r.map out/$r.tmix
+            rm r.map
+          done
+          ls -l out
+
+      - name: Publish to the "data" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh release view data -R "$REPO" >/dev/null 2>&1 || gh release create data -R "$REPO" --title "Data peta" --latest=false \
+            --notes "Indeks pencarian (.tmix), dibuat dari peta Mapsforge. Data (c) OpenStreetMap contributors, ODbL 1.0."
+          gh release upload data out/*.tmix -R "$REPO" --clobber
