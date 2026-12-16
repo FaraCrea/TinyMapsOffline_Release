@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.6.0",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.0.apk",
-  "sha256": "cb5a8aabe70102006a725a7a5adebb3d10283d9a56354d65943fa5bc42e674dc",
-  "size": 1322236,
-  "notes": "Daftar belokan, tombol jalan salah, pilihan rute, ikon posisi (titik, panah, mobil, motor), tombol cepat bisa diatur, kategori cari berikon, hapus riwayat, masjid 4 arah, garis rute hijau di malam hari."
+  "versionCode": 10,
+  "versionName": "0.6.1",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.1.apk",
+  "sha256": "a21503bd48d38aa1a753bd781bfa7ffa2cef13fff60cc0d17edcf4b18cae7473",
+  "size": 1323133,
+  "notes": "Tombol dan menu lebih besar (bisa diatur), rute memakai tol saat diizinkan, zoom lebih ringan, teks kalkulasi rute, rekaman suara dibaca langsung dari APK."
 }
