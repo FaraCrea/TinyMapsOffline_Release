@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.5.0.apk",
-  "sha256": "1553651c61f26264ed6c3678888e6ac88757aa76d6135752bbf59c5a1490bd8f",
-  "size": 1305165,
-  "notes": "Tampilan baru, cari sambil mengetik, tema malam, suara rekaman, unduhan bisa dilanjutkan, pembaruan otomatis."
+  "versionCode": 6,
+  "versionName": "0.5.1",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.5.1.apk",
+  "sha256": "5f42596f1f7ff407ec51a30cac6bc373222f349282de715e702db3246f288bcd",
+  "size": 1306183,
+  "notes": "Tanggal data peta, unduh indeks cari untuk peta yang sudah terpasang, cek pembaruan peta ikut menawarkan file yang belum ada."
 }
