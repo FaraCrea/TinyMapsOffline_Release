@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.5.3",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.5.3.apk",
-  "sha256": "968771c8a145c072cdb0388bad715df5a32228af41f35ef84e89c50ec0cae413",
-  "size": 1311427,
-  "notes": "Rute tidak lagi masuk tol lewat jalan terowongan, hindari tol mencakup semua ruas tol, rute jauh jauh lebih cepat, kartu HUD tidak terpotong, tes suara menampilkan hasil."
+  "versionCode": 9,
+  "versionName": "0.6.0",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.0.apk",
+  "sha256": "cb5a8aabe70102006a725a7a5adebb3d10283d9a56354d65943fa5bc42e674dc",
+  "size": 1322236,
+  "notes": "Daftar belokan, tombol jalan salah, pilihan rute, ikon posisi (titik, panah, mobil, motor), tombol cepat bisa diatur, kategori cari berikon, hapus riwayat, masjid 4 arah, garis rute hijau di malam hari."
 }
