@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.5.2",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.5.2.apk",
-  "sha256": "3d083f88971517729e90873c5444588ae616f6d7c12e05c4fb2ae271f75bee36",
-  "size": 1306874,
-  "notes": "Tombol Setelan saat navigasi, layar tegak diperbaiki, pemasangan pembaruan berlanjut sendiri, ukuran file saat cek pembaruan peta, RAM tetap hemat."
+  "versionCode": 8,
+  "versionName": "0.5.3",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.5.3.apk",
+  "sha256": "968771c8a145c072cdb0388bad715df5a32228af41f35ef84e89c50ec0cae413",
+  "size": 1311427,
+  "notes": "Rute tidak lagi masuk tol lewat jalan terowongan, hindari tol mencakup semua ruas tol, rute jauh jauh lebih cepat, kartu HUD tidak terpotong, tes suara menampilkan hasil."
 }
