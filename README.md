@@ -18,7 +18,8 @@ Mulai v0.5.0 APK memakai kunci tetap. Dari v0.4.0 ke bawah: hapus (uninstall) ve
 - Ikon: Material Icons (Apache-2.0). Suara rekaman dibuat dengan eSpeak NG. Teks lisensi lengkap ada di dalam aplikasi.
 
 ## Riwayat
-- v0.7.2: ukuran tombol peta per elemen (cari, kompas, GPS, slider lebih kecil), menu dan huruf lebih kecil, posisi pengaturan tetap setelah ganti ukuran, info suara baru, layar tes suara baru, atribusi peta di pojok, tujuan hilang setelah navigasi berhenti.
+
+- v0.8.0 (17 Des 2026): bookmark alamat, pengingat servis, suara panduan English, tampilan lebih rapi.- v0.7.2: ukuran tombol peta per elemen (cari, kompas, GPS, slider lebih kecil), menu dan huruf lebih kecil, posisi pengaturan tetap setelah ganti ukuran, info suara baru, layar tes suara baru, atribusi peta di pojok, tujuan hilang setelah navigasi berhenti.
 - v0.7.1: folder suara bisa dipilih di mana saja (flashdisk atau internal). Catatan syarat: suara gratis adalah unduhan terpisah dan tanggung jawab pemakai.
 - v0.7.0: aplikasi tidak lagi mengunduh suara. Ada layar info suara gratis non-komersial (tautan, lisensi, cara memasang).
 - v0.6.9: paket suara kini memakai suara Piper (gratis, non-komersial) dengan layar lisensi sebelum unduh. Suara rekaman lama dibuang.
