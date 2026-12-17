@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.6.7",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.7.apk",
-  "sha256": "285af105db48e5802d37e43a89d26dcd8db7146848e871049518bdfaa66c7f30",
-  "size": 1357501,
-  "notes": "Pilihan Cara menggambar layar (Normal atau Aman) di Setelan untuk mengatasi kotak putih berkedip."
+  "versionCode": 17,
+  "versionName": "0.6.8",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.8.apk",
+  "sha256": "50db690f3607758a4230b7e91e79774ebc16bbb5e56dd8f80cdb5c79caf3a94a",
+  "size": 781713,
+  "notes": "Suara panduan kini paket terpisah yang diunduh sendiri (tidak ikut di aplikasi, APK jadi lebih kecil). Pilihan suara: Mati, Paket suara, atau Mesin suara (TTS)."
 }
