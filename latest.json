@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "0.9.1",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.9.1.apk",
+  "versionCode": 25,
+  "versionName": "0.9.2",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.9.2.apk",
   "sha256": "4849decfe1177d7855d746ae1772c42d791d1d400c868bb4e6108e5d29fe899a",
   "size": 796266,
-  "notes": "Perbaiki aplikasi langsung tertutup saat dibuka (v0.9.0)."
+  "notes": "Tombol cepat Bookmark dan ikon berwarna, kolom cari pas isi, biaya BBM berkoma, Tentang paling bawah, slider zoom lebih jelas."
 }
