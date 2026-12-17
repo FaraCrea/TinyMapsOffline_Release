@@ -2,7 +2,7 @@
   "versionCode": 25,
   "versionName": "0.9.2",
   "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.9.2.apk",
-  "sha256": "4849decfe1177d7855d746ae1772c42d791d1d400c868bb4e6108e5d29fe899a",
-  "size": 796266,
+  "sha256": "b96cf05910f59cd6bfe3e319705c620bfe6812cddd3968f3a6e7fa636cb71442",
+  "size": 796447,
   "notes": "Tombol cepat Bookmark dan ikon berwarna, kolom cari pas isi, biaya BBM berkoma, Tentang paling bawah, slider zoom lebih jelas."
 }
