@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.6.8",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.8.apk",
-  "sha256": "50db690f3607758a4230b7e91e79774ebc16bbb5e56dd8f80cdb5c79caf3a94a",
-  "size": 781713,
-  "notes": "Suara panduan kini paket terpisah yang diunduh sendiri (tidak ikut di aplikasi, APK jadi lebih kecil). Pilihan suara: Mati, Paket suara, atau Mesin suara (TTS)."
+  "versionCode": 18,
+  "versionName": "0.6.9",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.9.apk",
+  "sha256": "fa765b5f68356fb711480d69b70184ce50309e9e9e58dfb2184abfb43fbbc02c",
+  "size": 782318,
+  "notes": "Paket suara kini memakai suara Piper (gratis, non-komersial) dengan layar lisensi sebelum unduh. Suara rekaman lama dibuang."
 }

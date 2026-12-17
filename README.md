@@ -2,7 +2,7 @@
 
 Peta offline ringan untuk head unit mobil murah (RAM kecil). Kode sumber: FaraCrea/TinyMapsOffline.
 
-Unduh APK di folder `apk/` (terbaru: `TinyMaps-v0.6.8.apk`, 1.2 MB).
+Unduh APK di folder `apk/` (terbaru: `TinyMaps-v0.6.9.apk`, 1.2 MB).
 Mulai v0.5.0 APK memakai kunci tetap. Dari v0.4.0 ke bawah: hapus (uninstall) versi lama dulu, sekali ini saja. Setelah itu aplikasi bisa memperbarui sendiri.
 
 ## Cara pakai singkat
@@ -18,6 +18,7 @@ Mulai v0.5.0 APK memakai kunci tetap. Dari v0.4.0 ke bawah: hapus (uninstall) ve
 - Ikon: Material Icons (Apache-2.0). Suara rekaman dibuat dengan eSpeak NG. Teks lisensi lengkap ada di dalam aplikasi.
 
 ## Riwayat
+- v0.6.9: paket suara kini memakai suara Piper (gratis, non-komersial) dengan layar lisensi sebelum unduh. Suara rekaman lama dibuang.
 - v0.6.8: suara panduan kini paket terpisah yang diunduh sendiri (tidak ikut di aplikasi, APK jadi lebih kecil). Pilihan suara: Mati, Paket suara, atau Mesin suara (TTS).
 - v0.6.7: pilihan Cara menggambar layar (Normal atau Aman) di Setelan untuk mengatasi kotak putih berkedip.
 - v0.6.6: ukuran tombol peta, menu, dan huruf bisa diatur terpisah; kartu masjid tidak terpotong; warna peta siang mirip Google Maps.
