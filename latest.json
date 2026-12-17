@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "0.11.1",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.11.1.apk",
-  "sha256": "a6b3121ff2b5a1362bf1ae2bd61b2e20c6676f7c489e7f0e398f34e2f5efd7a0",
-  "size": 806373,
-  "notes": "Kompas, slider zoom (tanpa gerigi) dan tombol GPS di kiri-tengah, km/j di kiri bawah, konfirmasi hapus bookmark, layar salat baru berwarna dengan keutamaan salat (hadis) dan ayat harian."
+  "versionCode": 34,
+  "versionName": "0.11.2",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.11.2.apk",
+  "sha256": "031f4484058b8e11ad06f0419ae76f7fc642cfbc3095e20f4eacbed5f8832ca1",
+  "size": 806723,
+  "notes": "Versi final pra-rilis. Halaman Tentang & pembaruan dirombak: kartu identitas, bagian Pembaruan, Informasi, Perangkat, dan Diagnosa dengan kartu bergaris."
 }
