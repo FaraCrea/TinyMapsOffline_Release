@@ -1,8 +1,8 @@
 # TinyMaps – Rilis APK
 
-Peta offline ringan untuk head unit mobil murah (RAM kecil). Kode sumber: FaraCrea/TinyMapsOffline.
+Peta offline ringan untuk head unit mobil murah (RAM kecil). Kode sumber: privat.
 
-Unduh APK di folder `apk/` (terbaru: `TinyMaps-v0.7.2.apk`, 1.2 MB).
+Unduh APK di folder `apk/` (terbaru: `TinyMaps-v0.8.0.apk`, 0,8 MB).
 Mulai v0.5.0 APK memakai kunci tetap. Dari v0.4.0 ke bawah: hapus (uninstall) versi lama dulu, sekali ini saja. Setelah itu aplikasi bisa memperbarui sendiri.
 
 ## Cara pakai singkat
