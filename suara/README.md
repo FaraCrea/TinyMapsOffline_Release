@@ -15,5 +15,8 @@ Model Piper `id_ID-news_tts-medium` (rhasspy/piper-voices), dilatih dari dataset
 Klip dibuat dengan Piper memakai `tools/voice/make_piper.sh` di repo TinyMapsOffline. Teks lengkap: `LICENSE.txt` di dalam zip.
 
 ## Memasang
-Ekstrak zip, salin semua file `.ogg` ke folder `suara` di sebelah peta (flashdisk atau memori internal). Nama file harus sama (`kiri.ogg`, `kanan.ogg`, ...).
-Lalu di TinyMaps: Setelan, Suara panduan, pilih **Klip dari folder suara**.
+Ekstrak zip, simpan semua file `.ogg` di folder mana saja (flashdisk atau memori internal). Nama file harus sama (`kiri.ogg`, `kanan.ogg`, ...).
+Lalu di TinyMaps: Setelan, Suara panduan, **Folder suara** (tunjuk folder itu), lalu pilih **Klip dari folder suara**.
+
+## Tanggung jawab
+Suara ini bukan bagian dari TinyMaps. Fara Creative tidak menjual, tidak mengunduhkan, dan tidak menjamin suara ini; mengunduh dan mematuhi lisensinya adalah tanggung jawab masing-masing pemakai. Tanpa suara ini TinyMaps tetap berjalan penuh (mesin suara TTS, bip, atau suara dimatikan).
