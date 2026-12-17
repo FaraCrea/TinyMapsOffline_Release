@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "0.10.1",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.10.1.apk",
-  "sha256": "dc9b2842a2575cfce51833069111257e7fa0d2e3818b1c8dab2f36e0cf4d18f8",
-  "size": 796908,
-  "notes": "Perbaikan tata letak Sudut (nama jalan tidak menimpa bar tiba), suara English memakai klip."
+  "versionCode": 28,
+  "versionName": "0.10.2",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.10.2.apk",
+  "sha256": "f3f7e490c5e8337408550f5e71d7d0aa0c9f0462fef89ed07810ff58ff25ab43",
+  "size": 800167,
+  "notes": "Masjid terdekat saat waktu salat tampil langsung di peta (4 arah, searah jalan hijau, jarak real-time). Layar waktu salat baru, warna cocok tema."
 }
