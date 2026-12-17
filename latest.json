@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.6.2",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.2.apk",
-  "sha256": "7df3258424fb5b254009719eeb20a73406a491e05317666e0306e9f5fd59d6e0",
-  "size": 1324693,
-  "notes": "Perjalanan jauh menampilkan pilihan lewat tol atau tanpa tol, peringatan sebelum jalan, zoom lebih hemat RAM di head unit 1 GB, catatan penutupan tidak normal di Tentang."
+  "versionCode": 12,
+  "versionName": "0.6.3",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.3.apk",
+  "sha256": "03735ae2190b829f828e1014ef72f714a5622d7a1e5c402317f1ab1cad1efd22",
+  "size": 1326003,
+  "notes": "Folder peta tetap diingat setelah head unit dinyalakan ulang, persen saat mengunduh pembaruan, tampilan jadwal salat baru."
 }
