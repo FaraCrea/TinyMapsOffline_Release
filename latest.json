@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "0.10.5",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.10.5.apk",
-  "sha256": "c04c35f20f22525ccde1bca19410eb594624cda8178f475e612b274c4b7d932e",
-  "size": 805599,
-  "notes": "Kartu masjid menampilkan jarak jalan dan garis lurus, ikon posisi bergaris arah (kompas HP), gambar peta dibuat lebih aman saat zoom, catatan penutupan lebih rinci."
+  "versionCode": 32,
+  "versionName": "0.11.0",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.11.0.apk",
+  "sha256": "5490c034a5465d47384c55267dcab71d047673634f994d2024bf9adc3ed7cda3",
+  "size": 805375,
+  "notes": "Poles tampilan: kartu kaca setengah tembus, kecepatan di kiri atas, kartu belok pas isi, tombol cepat terpisah, kredit peta di kiri bawah, susunan Klasik/Kokpit/Dasbor/Peta penuh, peta malam gaya Google Maps, Setelan dirapikan, tombol Hapus bookmark."
 }
