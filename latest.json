@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "0.6.6",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.6.apk",
-  "sha256": "83be25e76cad4e0c583a694f586398d2bbdca6da9450a173ae76519d58a650ef",
-  "size": 1357423,
-  "notes": "Ukuran tombol peta, menu, dan huruf bisa diatur terpisah; kartu masjid tidak terpotong; warna peta siang mirip Google Maps."
+  "versionCode": 16,
+  "versionName": "0.6.7",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.7.apk",
+  "sha256": "285af105db48e5802d37e43a89d26dcd8db7146848e871049518bdfaa66c7f30",
+  "size": 1357501,
+  "notes": "Pilihan Cara menggambar layar (Normal atau Aman) di Setelan untuk mengatasi kotak putih berkedip."
 }
