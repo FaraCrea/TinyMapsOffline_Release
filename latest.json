@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.6.3",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.3.apk",
-  "sha256": "03735ae2190b829f828e1014ef72f714a5622d7a1e5c402317f1ab1cad1efd22",
-  "size": 1326003,
-  "notes": "Folder peta tetap diingat setelah head unit dinyalakan ulang, persen saat mengunduh pembaruan, tampilan jadwal salat baru."
+  "versionCode": 13,
+  "versionName": "0.6.4",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.4.apk",
+  "sha256": "6cc54b153921d3731e814de37c9ebb98ce8ff78369f1f050b1f4087166a2b704",
+  "size": 1329846,
+  "notes": "Slider zoom, alamat jalan dan wilayah di hasil cari, jumlah satelit saat mencari GPS, menu setelan dikelompokkan, kendaraan awal mobil."
 }
