@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "0.9.0",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.9.0.apk",
-  "sha256": "52d338149fee044218a76381386b4e647731eb7b4885ced6dd1ee2c3659d5bdb",
-  "size": 796275,
-  "notes": "Riwayat perjalanan + GPX, biaya BBM dan tol, cadangan bookmark, Plus Code, cari alamat di internet (saat diketuk), cuaca, bagikan lokasi."
+  "versionCode": 24,
+  "versionName": "0.9.1",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.9.1.apk",
+  "sha256": "4849decfe1177d7855d746ae1772c42d791d1d400c868bb4e6108e5d29fe899a",
+  "size": 796266,
+  "notes": "Perbaiki aplikasi langsung tertutup saat dibuka (v0.9.0)."
 }
