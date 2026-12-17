@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.6.4",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.4.apk",
-  "sha256": "6cc54b153921d3731e814de37c9ebb98ce8ff78369f1f050b1f4087166a2b704",
-  "size": 1329846,
-  "notes": "Slider zoom, alamat jalan dan wilayah di hasil cari, jumlah satelit saat mencari GPS, menu setelan dikelompokkan, kendaraan awal mobil."
+  "versionCode": 14,
+  "versionName": "0.6.5",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.6.5.apk",
+  "sha256": "299fa108936821eda743b520c68da4952570d83fe51f1d5bf2d9bc9642d48b48",
+  "size": 1356656,
+  "notes": "Suara panduan memakai rekaman suara Fara Creative, peringatan jarak jauh di 1 km dan 500 m, zoom keluar dibatasi agar RAM aman."
 }
