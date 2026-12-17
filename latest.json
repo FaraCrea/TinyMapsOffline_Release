@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "0.8.0",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.8.0.apk",
-  "sha256": "b87ad56e4cad35c1d8339c0b9dbdf2cba943b03530b4572f99ec38ac3414664c",
-  "size": 788767,
-  "notes": "Bookmark alamat (simpan saat tiba, nama bebas), pengingat servis dengan odometer, suara panduan English, tampilan lebih rapi."
+  "versionCode": 23,
+  "versionName": "0.9.0",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.9.0.apk",
+  "sha256": "52d338149fee044218a76381386b4e647731eb7b4885ced6dd1ee2c3659d5bdb",
+  "size": 796275,
+  "notes": "Riwayat perjalanan + GPX, biaya BBM dan tol, cadangan bookmark, Plus Code, cari alamat di internet (saat diketuk), cuaca, bagikan lokasi."
 }
