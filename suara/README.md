@@ -1,11 +1,19 @@
-# Paket suara TinyMaps (bahasa Indonesia)
+# Suara panduan TinyMaps (gratis, non-komersial)
 
-Klip suara panduan, dipisah dari aplikasi. Diunduh dari dalam aplikasi: Setelan, Suara panduan, Paket suara.
+TinyMaps tidak membawa suara panduan dan tidak mengunduhnya sendiri. File di folder ini disediakan terpisah untuk siapa saja yang mau memakainya.
 
-**Lisensi: CC BY-NC-SA 4.0. Gratis, hanya untuk pemakaian non-komersial. Tidak boleh dijual atau dimasukkan ke produk berbayar.**
+**Unduh:** https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/suara/suara-id.zip
 
-Suara: model Piper `id_ID-news_tts-medium` (rhasspy/piper-voices), dilatih dari dataset berita bahasa Indonesia
+## Lisensi: CC BY-NC-SA 4.0
+- Gratis, tetapi **hanya untuk pemakaian non-komersial**. Tidak boleh dijual atau dimasukkan ke produk berbayar.
+- Wajib menyebut sumber (di bawah), dan hasil olahan memakai lisensi yang sama.
+- Dengan mengunduh, kamu sendiri yang menerima lisensi itu: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+## Sumber
+Model Piper `id_ID-news_tts-medium` (rhasspy/piper-voices), dilatih dari dataset berita bahasa Indonesia
 (Sakti dkk., https://github.com/s-sakti/data_indsp_news_tts), disempurnakan dari suara Hi-Fi TTS (Cori Samuel, CC BY 4.0).
-Teks lengkap: `LICENSE.txt` di dalam zip. Cara membuatnya: `tools/voice/make_piper.sh` di repo TinyMapsOffline.
+Klip dibuat dengan Piper memakai `tools/voice/make_piper.sh` di repo TinyMapsOffline. Teks lengkap: `LICENSE.txt` di dalam zip.
 
-Pasang manual: salin file .ogg dari `suara-id.zip` ke folder `suara` di sebelah peta (flashdisk atau memori internal). Nama file harus sama, misalnya `kiri.ogg`.
+## Memasang
+Ekstrak zip, salin semua file `.ogg` ke folder `suara` di sebelah peta (flashdisk atau memori internal). Nama file harus sama (`kiri.ogg`, `kanan.ogg`, ...).
+Lalu di TinyMaps: Setelan, Suara panduan, pilih **Klip dari folder suara**.
