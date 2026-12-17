@@ -20,3 +20,8 @@ Lalu di TinyMaps: Setelan, Suara panduan, **Folder suara** (tunjuk folder itu), 
 
 ## Tanggung jawab
 Suara ini bukan bagian dari TinyMaps. Fara Creative tidak menjual, tidak mengunduhkan, dan tidak menjamin suara ini; mengunduh dan mematuhi lisensinya adalah tanggung jawab masing-masing pemakai. Tanpa suara ini TinyMaps tetap berjalan penuh (mesin suara TTS, bip, atau suara dimatikan).
+
+---
+
+## Paket English (`suara-en.zip`)
+Suara English dari model Kokoro-82M (hexgrad), suara `af_heart`, lisensi Apache 2.0 (gratis, boleh komersial, sebut sumbernya). Sumber model: https://huggingface.co/hexgrad/Kokoro-82M. Nama file sama dengan paket Indonesia; pasang di folder terpisah, pilih lewat **Folder suara**, lalu ganti **Bahasa suara panduan** ke English.

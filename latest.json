@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "0.10.0",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.10.0.apk",
-  "sha256": "bceeb374d5e2725520b43c39c25aea09cc27352c5645cf3afebebf84b4ceb5d9",
-  "size": 796834,
-  "notes": "Tema HUD baru: Sudut Pro dan Panel kiri. Tema Bawah dihapus."
+  "versionCode": 27,
+  "versionName": "0.10.1",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.10.1.apk",
+  "sha256": "dc9b2842a2575cfce51833069111257e7fa0d2e3818b1c8dab2f36e0cf4d18f8",
+  "size": 796908,
+  "notes": "Perbaikan tata letak Sudut (nama jalan tidak menimpa bar tiba), suara English memakai klip."
 }
