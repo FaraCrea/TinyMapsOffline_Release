@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "0.10.4",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.10.4.apk",
-  "sha256": "0fba2067704fe1e2cc8ad87c1fbb62f75c94bc3385cc004dda2b3b293ceb2680",
-  "size": 804230,
-  "notes": "Pencarian masjid saat waktu salat lebih tepat (radius 8 km, ikut pemindaian tempat ibadah), ikon masjid, nama susunan layar lebih jelas, pratinjau susunan memakai tampilan asli."
+  "versionCode": 31,
+  "versionName": "0.10.5",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.10.5.apk",
+  "sha256": "c04c35f20f22525ccde1bca19410eb594624cda8178f475e612b274c4b7d932e",
+  "size": 805599,
+  "notes": "Kartu masjid menampilkan jarak jalan dan garis lurus, ikon posisi bergaris arah (kompas HP), gambar peta dibuat lebih aman saat zoom, catatan penutupan lebih rinci."
 }

@@ -2,7 +2,7 @@
 
 Peta offline ringan untuk head unit mobil murah (RAM kecil). Kode sumber: privat.
 
-Unduh APK di folder `apk/` (terbaru: `TinyMaps-v0.10.4.apk`, 0,8 MB).
+Unduh APK di folder `apk/` (terbaru: `TinyMaps-v0.10.5.apk`, 0,8 MB).
 Mulai v0.5.0 APK memakai kunci tetap. Dari v0.4.0 ke bawah: hapus (uninstall) versi lama dulu, sekali ini saja. Setelah itu aplikasi bisa memperbarui sendiri.
 
 ## Cara pakai singkat
@@ -19,6 +19,7 @@ Mulai v0.5.0 APK memakai kunci tetap. Dari v0.4.0 ke bawah: hapus (uninstall) ve
 
 ## Riwayat
 
+- v0.10.5 (17 Des 2026): jarak jalan dan garis lurus di kartu masjid, arah ikon posisi, pengaman gambar saat zoom.
 - v0.10.4 (17 Des 2026): pencarian masjid lebih tepat, ikon masjid, nama susunan layar, pratinjau tampilan asli.
 - v0.10.3 (17 Des 2026): jarak masjid lewat jalan, panah tepi layar, setelan zoom masjid, pratinjau susunan layar.
 - v0.10.2 (17 Des 2026): masjid terdekat langsung di peta, layar waktu salat baru.
