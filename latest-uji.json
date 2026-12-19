@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "0.12.16-uji",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.16-uji.apk",
-  "sha256": "79c22639b3926977347e2437d26ab5b2abe0e9dd79567b6b9847bf1ad133756b",
-  "size": 859415,
-  "notes": "Versi uji (bukan rilis). Cuaca dari MET Norway, kebijakan privasi di Setelan, info lisensi lengkap."
+  "versionCode": 52,
+  "versionName": "0.12.17-uji",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.17-uji.apk",
+  "sha256": "df0908e4e1d2826522a6a537bfd76a1c42017b61448e7ae91546b41c5f521dd5",
+  "size": 857362,
+  "notes": "Versi uji (bukan rilis). Persiapan versi Play Store; isi aplikasi head unit sama dengan 0.12.16."
 }
