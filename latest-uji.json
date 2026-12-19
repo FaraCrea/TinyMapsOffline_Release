@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "0.12.19-uji",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.19-uji.apk",
-  "sha256": "fe8e8e0a0654c178546142793e6712fa9174760e4d6bc15417762ae679df3630",
-  "size": 861924,
-  "notes": "Versi uji (bukan rilis). Menu baru Performa & RAM dengan mode hemat, bawaan instalasi baru hemat RAM, rute lebih ringan di head unit RAM kecil, tombol ikon tempat di kiri bawah, pratinjau tema malam."
+  "versionCode": 55,
+  "versionName": "0.12.20-uji",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.20-uji.apk",
+  "sha256": "6132527b1b32eb6ae71ff0dbfd1e033414674737e0007b4ab16aa520b8521147",
+  "size": 862734,
+  "notes": "Versi uji (bukan rilis). Rincian RAM (ketuk angka RAM di peta), tombol Bersihkan memori, skala peta 75%, memori rute dilepas lebih cepat di head unit RAM kecil."
 }
