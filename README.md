@@ -13,9 +13,11 @@ Mulai v0.5.0 APK memakai kunci tetap. Dari v0.4.0 ke bawah: hapus (uninstall) ve
 
 ## Lisensi
 - Data peta: © OpenStreetMap contributors, lisensi ODbL 1.0.
-- Mesin peta: Mapsforge (LGPL-3.0). AndroidSVG (Apache-2.0).
+- Mesin peta: Mapsforge (LGPL-3.0). AndroidSVG (Apache-2.0). Paket relink LGPL ada di folder `relink/`.
 - Mesin rute: BRouter (MIT). Data rute dari OSM (ODbL).
-- Ikon: Material Icons (Apache-2.0). Suara rekaman dibuat dengan eSpeak NG. Teks lisensi lengkap ada di dalam aplikasi.
+- Data cuaca: MET Norway (CC BY 4.0, NLOD 2.0).
+- Aplikasi tidak membawa klip suara. Paket suara English (Apache 2.0) ada di folder `suara/`.
+- Teks lisensi lengkap ada di dalam aplikasi (Setelan, Tentang). Kebijakan privasi: `PRIVASI.md`.
 
 ## Riwayat
 
