@@ -21,3 +21,51 @@ palindra;Palembang–Indralaya;palembang.*indralaya;27000;18.3;Katadata 2026 (pa
 permai;Pekanbaru–Dumai;pekanbaru.*dumai;171500;122.2;Katadata 2026 (panjang dari OSM)
 sibanceh;Banda Aceh–Sigli;banda aceh.*sigli|sigli.*banda aceh;65000;72.2;Katadata 2026 (panjang dari OSM)
 jogsol;Solo–Yogyakarta (Kartasura–Prambanan);yogyakarta.*surakarta|surakarta.*yogyakarta|solo.*yogyakarta|jogja.*solo;57000;42;Bisnis.com Agu 2025 (Kartasura–Prambanan)
+# Tambahan 19 Des 2026. Tarif dari daftar media (sumber per baris). Sistem terbuka (JORR, Dalam Kota, Jagorawi) bertarif datar per masuk; di sini dibagi panjang ruas, jadi perjalanan pendek bisa lebih murah dari tarif gerbang. Panjang dari OpenStreetMap.
+mbz;Layang MBZ (ikut Jakarta–Cikampek);sheikh mohammed bin zayed|layang mbz;18500;37.7;Dihitung dari tarif Jakarta–Cikampek Rp27.000/55 km
+jktmerak;Jakarta–Tangerang–Merak;jakarta\s*-\s*merak|tangerang\s*-\s*merak|jakarta\s*-\s*tangerang;66500;98.2;Tribunnews Mar 2026 (Jakarta–Tangerang Rp8.500 + Tangerang–Merak Rp58.000)
+balsam;Balikpapan–Samarinda;balikpapan\s*-\s*samarinda|samarinda\s*-\s*balikpapan;146500;96.2;Tribunnews Mar 2026
+kister;Kisaran–Indrapura–Tebing Tinggi;kisaran\s*-\s*tebing tinggi|indrapura\s*-\s*kisaran;92500;69.9;Katadata 2026 (Indrapura–Kisaran Rp64.000 + Indrapura–Tebing Tinggi Rp28.500)
+tebpar;Tebing Tinggi–Sinaksak (arah Parapat);tebing tinggi\s*-\s*parapat|sinaksak;52000;58.2;Katadata 2026 (selisih Indrapura–Sinaksak dan Indrapura–Tebing Tinggi)
+medtt;Medan–Kualanamu–Tebing Tinggi;medan\s*-\s*tebing tinggi|medan\s*-\s*kualanamu;60000;51;Tribunnews Mar 2026
+pekpad;Pekanbaru–XIII Koto Kampar;pekanbaru\s*-\s*padang|pekanbaru\s*-\s*bangkinang;78000;65.2;Katadata 2026 (Sungai Pinang–XIII Koto Kampar)
+padpek;Padang–Sicincin;padang\s*-\s*pekanbaru|padang\s*-\s*sicincin;50500;35.8;Katadata 2026
+inmu;Indralaya–Prabumulih;indralaya\s*-\s*(muara enim|prabumulih);85000;63.8;Katadata 2026
+kapalbet;Kayu Agung–Palembang (Kramasan);kayu agung\s*-\s*palembang;50000;38.4;Katadata 2026 (Kayu Agung–Kramasan; Kramasan–Betung belum bertarif)
+binlan;Binjai–Pangkalan Brandan;binjai\s*-\s*langsa|binjai\s*-\s*pangkalan;81000;57.9;Katadata 2026
+medbin;Medan–Binjai;medan\s*-\s*binjai;27500;16.7;Katadata 2026 (Tanjung Mulia–Binjai)
+belmera;Belawan–Medan–Tanjung Morawa;belmera|belawan;9000;30.7;Tribunnews Mar 2026
+baytem;Bayung Lencir–Tempino;bayung lencir;51500;32.6;Katadata 2026 (berlaku 21 Agu 2026)
+bengkulu;Bengkulu–Taba Penanjung;bengkulu\s*-\s*lubuklinggau|bengkulu\s*-\s*taba;23500;16.6;Katadata 2026
+cisumdawu;Cileunyi–Sumedang–Dawuan;cileunyi\s*-\s*sumedang|cisumdawu;78500;60.9;par.co.id 2026
+cipularang;Cikampek–Purwakarta–Padalarang;cikampek\s*-\s*purwakarta|cipularang;45000;55.6;Tribunnews Mar 2026
+padaleunyi;Padalarang–Cileunyi;padalarang\s*-\s*cileunyi|padaleunyi;10500;34.3;Tribunnews Mar 2026
+soroja;Soreang–Pasirkoja;soreang|pasirkoja;8500;11.4;par.co.id 2026
+jorr;Lingkar Luar Jakarta (JORR);lingkar luar jakarta|jorr;17000;59;Tribunnews Mar 2026 (tarif datar)
+dalkot;Dalam Kota Jakarta (Cawang–Pluit);cawang\s*-\s*pluit|dalam kota jakarta|lingkar dalam jakarta|wiyoto wiyono;11000;29.9;Tribunnews Mar 2026 (tarif datar)
+cinjag;Cinere–Jagorawi;cinere\s*-\s*jagorawi;15000;12.4;Tribunnews Mar 2026
+jagorawi;Jakarta–Bogor–Ciawi (Jagorawi);jakarta\s*-\s*bogor\s*-\s*ciawi|^jalan tol jagorawi$;7500;47.1;par.co.id 2026 (tarif datar)
+bocimi;Bogor–Ciawi–Sukabumi;ciawi\s*-\s*sukabumi;19000;25.4;par.co.id 2026
+sedyatmo;Prof. Sedyatmo (bandara);sedyatmo;8500;20.8;Tribunnews Mar 2026
+cibcil;Cibitung–Cilincing;cibitung\s*-\s*cilincing;69500;34.2;Tribunnews Mar 2026
+cimcib;Cimanggis–Cibitung;cimanggis\s*-\s*cibitung;54000;26.3;Tribunnews Mar 2026
+kunceng;Kunciran–Cengkareng;batuceper|kunciran\s*-\s*cengkareng;27000;14;Tribunnews Mar 2026
+kunser;Kunciran–Serpong;kunciran\s*-\s*serpong;21500;11.2;Tribunnews Mar 2026
+sercin;Serpong–Cinere;serpong\s*-\s*cinere|cinere\s*-\s*serpong;18500;10.5;Tribunnews Mar 2026
+serbal;Serpong–Balaraja (seksi 1);serpong\s*-\s*balaraja;13000;10;infotol.id (Serpong–SS CBD Rp6.000 + SS CBD–SS Legok Rp7.000)
+passer;Pondok Aren–Serpong;ulujami\s*-\s*serpong|pondok aren\s*-\s*serpong;9500;11.8;infotol.id
+desari;Depok–Antasari;depok\s*-\s*antasari;13500;11.1;astraotoshop.com 2026
+akspriok;Akses Tanjung Priok;akses tanjung priok;17000;11.3;infotol.id
+serpan;Serang–Panimbang;serang\s*-\s*panimbang;38000;50.3;par.co.id 2026
+semdem;Semarang–Demak;semarang\s*-\s*demak;19000;15.3;infotol.id (Sayung–Demak)
+surgem;Surabaya–Gempol;surabaya\s*-\s*gempol;29000;42.4;Tribunnews Mar 2026 (Dupak–Waru, Waru–Porong, Porong–Gempol, Kejapanan–Gempol dijumlah)
+gempan;Gempol–Pandaan;gempol\s*-\s*pandaan;14500;13.1;Tribunnews Mar 2026
+panmal;Pandaan–Malang;pandaan\s*-\s*malang;38000;39.8;Tribunnews Mar 2026
+gempas;Gempol–Pasuruan;gempol\s*-\s*pasuruan;48500;33.5;Tribunnews Mar 2026
+paspro;Pasuruan–Probolinggo;pasuruan\s*-\s*probolinggo;52000;39.3;Tribunnews Mar 2026
+probowangi;Probolinggo–Banyuwangi (Gending–Paiton);probolinggo\s*-\s*banyuwangi;36000;24.6;Pewarta Okt 2026 (berlaku 14 Okt 2026)
+sugi;Surabaya–Gresik;surabaya\s*-\s*gresik;27500;20.8;par.co.id 2026
+klbm;Krian–Legundi–Bunder–Manyar;krian;47500;28;infotol.id (relasi terjauh)
+waruj;Waru–Juanda;waru\s*-\s*juanda;9500;13.9;infotol.id
+manbit;Manado–Bitung;manado\s*-\s*bitung;49000;40.7;Tribunnews Mar 2026
+balimandara;Bali Mandara;bali mandara;14000;18.9;Tribunnews Mar 2026 (Otomotifnet menyebut Rp13.000)
