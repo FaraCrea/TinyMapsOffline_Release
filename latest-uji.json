@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "0.12.6-uji",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.6-uji.apk",
-  "sha256": "894c9834f5eaf1d4c2cfbd1afe6a384443315db8e270b257ea60d7c9c659b5dc",
-  "size": 844926,
-  "notes": "Versi uji (bukan rilis). Pengaturan suara dan rute dirapikan, tarif tol hanya dari data, unduhan dan pembaruan bisa dipilih per bagian, Tempat bersama."
+  "versionCode": 42,
+  "versionName": "0.12.7-uji",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.7-uji.apk",
+  "sha256": "6290995ece5f6d62ab39a02a5af2ddd03eac8f7817e5d2e39f2d8e214c6784cc",
+  "size": 846934,
+  "notes": "Versi uji (bukan rilis). Unduh wilayah bisa memilih bagian sejak awal, cek pembaruan lebih jelas, data tol dan Tempat bersama di menunya sendiri dengan konfirmasi, menu Bagikan dan gabungkan."
 }
