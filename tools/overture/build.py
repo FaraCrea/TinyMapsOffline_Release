@@ -5,7 +5,7 @@ licensed CDLA Permissive 2.0 / Apache 2.0 / CC0 (see docs.overturemaps.org/attri
 
 Output format is the app's search index (see SearchIndex.java / BuildIndex.java):
 "TMIX1", 1369 bucket offsets + end offset (big-endian long), then lines
-"norm \t name \t kind \t type \t latE5 \t lonE5 \n", each line in the bucket of every word's first two letters.
+"norm \t name \t kind \t type \t latE5 \t lonE5 \n", each line in the bucket of every word's first two letters of the name (the town is matched, not bucketed).
 
 Usage: python build.py <overture release, e.g. 2026-12-16.0> <out dir>
 """
@@ -147,7 +147,9 @@ def main():
             k = (label + (" \u00b7 " + loc if loc else ""))[:70]
             full = norm(name + " " + loc) if loc else n
             line = f"{full}\t{name}\t{k}\t{group}\t{round(lat * 1e5)}\t{round(lon * 1e5)}\n".encode("utf-8")
-            words = full.split(" ")
+            # Only the name's words pick buckets; the town is still matched inside the line.
+            # Bucketing by town too would put every place of a city in that city's bucket.
+            words = n.split(" ")
             into = set()
             for w in words:
                 if len(words) > 1 and w in ("jalan", "gang"):
