@@ -1,0 +1,28 @@
+name: shared-places
+
+# Merges every .tsv in tempat-bersama/ (lists exported from TinyMaps) into tempat-bersama.tmix and
+# publishes it on the "data" release. Runs when a file is added there.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['tempat-bersama/**', 'tools/bersama/**', '.github/workflows/shared-places.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build tempat-bersama.tmix
+        run: python tools/bersama/build.py tempat-bersama tempat-bersama.tmix
+      - name: Publish to the "data" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: gh release upload data tempat-bersama.tmix -R "$REPO" --clobber
