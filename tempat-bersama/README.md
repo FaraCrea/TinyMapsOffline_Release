@@ -14,8 +14,14 @@ Memasang penerimanya (sekali saja, oleh pemilik aplikasi):
 3. Terapkan > Deployment baru > pilih jenis "Aplikasi web".
    Jalankan sebagai: Saya. Yang memiliki akses: Siapa saja. Tekan Terapkan dan izinkan aksesnya
    (kalau muncul "Google belum memverifikasi aplikasi ini": Lanjutan > Buka ...).
-4. Salin URL aplikasi web (berakhiran `/exec`). URL ini dipakai aplikasi untuk mengirim, dan disimpan
-   sebagai variabel repo `TEMPAT_SHEET_URL` untuk workflow.
+4. Salin URL aplikasi web (berakhiran `/exec`). URL ini dipakai aplikasi untuk mengirim dan dibaca
+   workflow `shared-places`.
+
+Memantau: tab pertama spreadsheet berisi semua kiriman (baris 1 judul kolom). Link `/exec?info=1`
+menampilkan nama dan link spreadsheet, jumlah kiriman, dan waktu kiriman terakhir.
+
+Memperbarui skrip tanpa mengganti URL: tempel kode baru di Apps Script, simpan, lalu Terapkan >
+Kelola deployment > ikon pensil > Versi: Versi baru > Terapkan.
 
 Siapa pun yang punya aplikasi bisa mengirim, jadi skrip hanya menerima baris berformat benar dengan
 koordinat di sekitar Indonesia. Baris yang salah bisa dihapus langsung di sheet.
