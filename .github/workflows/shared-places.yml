@@ -25,7 +25,7 @@ jobs:
       - name: Take in what the app sent to the Google Sheet
         env:
           # The same address is in the app (Catalog.SHARED_UPLOAD_URL); a repository variable overrides it.
-          SHEET_URL: ${{ vars.TEMPAT_SHEET_URL || 'https://script.google.com/macros/s/AKfycbxT2qquL_FxqlE1sp1Z-jdHTdQUgoFRGWiyzlo8X052KewqPL7rUBb-cTFK9pdXhBoeHw/exec' }}
+          SHEET_URL: ${{ vars.TEMPAT_SHEET_URL || 'https://script.google.com/macros/s/AKfycbwsLdRkUo2B-RqOjZZhAnIuZgJ_KGbRc-Pmk0yJHwsbiEw1mWhVEBASIstrbJRZePeR/exec' }}
         run: |
           if [ -n "$SHEET_URL" ]; then
             curl -fsSL --retry 3 "$SHEET_URL" -o tempat-bersama/zz-google-sheet.tsv || echo "Sheet tidak terbaca, lewati"
