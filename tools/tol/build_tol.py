@@ -4,7 +4,8 @@ part of a route per ruas; toll roads not in tarif.csv fall back to the app's per
 
 tol.txt:
   # comment lines
-  R <tab> idx <tab> nama <tab> tarif <tab> panjang_km <tab> rupiah_per_km
+  R <tab> idx <tab> nama <tab> tarif <tab> panjang_km <tab> rupiah_per_km <tab> sumber
+  M <tab> nama OSM <tab> panjang_km   (tol tanpa tarif di tabel; aplikasi memakai rata-rata per km)
   P <tab> idx <tab> latE5 <tab> lonE5
 """
 import json, math, re, sys, time, urllib.request, urllib.parse, datetime
@@ -48,14 +49,16 @@ pts = {i: [] for i in range(len(rows))}
 osm_m = [0.0] * len(rows)
 unmatched = {}
 for el in data.get("elements", []):
-    name = (el.get("tags", {}).get("name") or "").lower().replace("\u2013", "-").replace("\u2014", "-")
+    orig = (el.get("tags", {}).get("name") or "").strip()
+    name = orig.lower().replace("\u2013", "-").replace("\u2014", "-")
     geom = [(g["lat"], g["lon"]) for g in el.get("geometry", [])]
     if len(geom) < 2:
         continue
     idx = next((i for i, r in enumerate(rows) if name and r["re"].search(name)), None)
     length = sum(dist(geom[i - 1], geom[i]) for i in range(1, len(geom)))
     if idx is None:
-        unmatched[name or "(tanpa nama)"] = unmatched.get(name or "(tanpa nama)", 0) + length
+        key = orig or "(tanpa nama)"
+        unmatched[key] = unmatched.get(key, 0) + length
         continue
     osm_m[idx] += length
     acc = 250.0
@@ -73,8 +76,12 @@ with open(out, "w", encoding="utf-8") as f:
     f.write("# Jalan: (c) OpenStreetMap contributors, ODbL 1.0. Tarif Golongan I: lihat kolom sumber di tarif.csv.\n")
     for i, r in enumerate(rows):
         rate = r["tarif"] / r["km"]
-        f.write(f"R\t{i}\t{r['nama']}\t{r['tarif']}\t{r['km']}\t{round(rate)}\n")
+        f.write(f"R\t{i}\t{r['nama']}\t{r['tarif']}\t{r['km']}\t{round(rate)}\t{r['src']}\n")
         print(f"{r['nama']}: {len(pts[i])} titik, OSM {osm_m[i] / 2000:.1f} km (dua jalur dibagi 2) vs tabel {r['km']} km, Rp {rate:.0f}/km", flush=True)
+    # Toll roads with no tariff yet (both carriageways summed, so halved), longest first.
+    for n, m in sorted(unmatched.items(), key=lambda x: -x[1]):
+        if m / 2000 >= 1 and n != "(tanpa nama)":
+            f.write(f"M\t{n.replace(chr(9), ' ')}\t{m / 2000:.1f}\n")
     for i in range(len(rows)):
         seen = set()
         for la, lo in pts[i]:
