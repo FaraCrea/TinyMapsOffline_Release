@@ -8,10 +8,16 @@ palikanci;Palimanan–Kanci;palimanan.*kanci|palikanci;13500;26.3;Katadata Des 2
 kapes;Kanci–Pejagan;kanci.*pejagan;31500;35;Katadata Des 2026
 pepe;Pejagan–Pemalang;pejagan.*pemalang;66000;57.5;Katadata Des 2026
 pemabat;Pemalang–Batang;pemalang.*batang;53000;39.2;Katadata Des 2026
-batsem;Batang–Semarang;batang.*semarang;144500;75;Katadata Des 2026
-smgabc;Semarang ABC (dalam kota);semarang (seksi|section)|dalam kota semarang|semarang a\b|semarang b\b|semarang c\b;6000;24.8;Katadata Des 2026
+batsem;Batang–Semarang;batang.*semarang|semarang.*batang;144500;75;Katadata Des 2026
+smgabc;Semarang ABC (dalam kota);^jalan tol semarang$|semarang (seksi|section)|dalam kota semarang;6000;24.8;Katadata Des 2026
 semsol;Semarang–Solo;semarang.*(solo|surakarta)|(solo|surakarta).*semarang;92000;72.6;Katadata Des 2026
 solngawi;Solo–Ngawi;(solo|surakarta).*ngawi|ngawi.*(solo|surakarta);163500;90.4;Katadata Des 2026
 ngawiker;Ngawi–Kertosono;ngawi.*kertosono|kertosono.*ngawi;102000;87;Katadata Des 2026
 kermoj;Kertosono–Mojokerto;kertosono.*mojokerto|mojokerto.*kertosono;55000;40.5;Katadata Des 2026
 sumo;Surabaya–Mojokerto;surabaya.*mojokerto|mojokerto.*surabaya|sumo;43500;36.3;Katadata Des 2026
+bakter;Bakauheni–Terbanggi Besar;bakauheni.*terbanggi;254000;141.2;Katadata 2026 (panjang dari OSM)
+terpeka;Terbanggi Besar–Kayu Agung;terbanggi.*kayu agung;255500;190;Katadata 2026 (panjang dari OSM)
+palindra;Palembang–Indralaya;palembang.*indralaya;27000;18.3;Katadata 2026 (panjang dari OSM)
+permai;Pekanbaru–Dumai;pekanbaru.*dumai;171500;122.2;Katadata 2026 (panjang dari OSM)
+sibanceh;Banda Aceh–Sigli;banda aceh.*sigli|sigli.*banda aceh;65000;72.2;Katadata 2026 (panjang dari OSM)
+jogsol;Solo–Yogyakarta (Kartasura–Prambanan);yogyakarta.*surakarta|surakarta.*yogyakarta|solo.*yogyakarta|jogja.*solo;57000;42;Bisnis.com Agu 2025 (Kartasura–Prambanan)
