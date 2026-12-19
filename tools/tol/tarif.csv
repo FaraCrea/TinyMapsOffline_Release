@@ -1,0 +1,17 @@
+# Tarif tol Golongan I (mobil pribadi) per ruas, untuk perkiraan biaya di TinyMaps.
+# Kolom: id;nama;pola nama OSM (regex, huruf kecil);tarif rupiah;panjang km;sumber
+# Ubah tarif di sini saat ada penyesuaian; workflow "toll-data" membuat ulang tol.txt dan menerbitkannya.
+# Panjang ruas: perkiraan umum, dicocokkan dengan panjang jalan di OpenStreetMap di log workflow.
+japek;Jakarta–Cikampek;jakarta.*cikampek|cikampek.*jakarta;27000;55;Katadata Des 2026
+cipali;Cikopo–Palimanan;cikopo.*palimanan|cipali;132000;116.8;Katadata Des 2026
+palikanci;Palimanan–Kanci;palimanan.*kanci|palikanci;13500;26.3;Katadata Des 2026
+kapes;Kanci–Pejagan;kanci.*pejagan;31500;35;Katadata Des 2026
+pepe;Pejagan–Pemalang;pejagan.*pemalang;66000;57.5;Katadata Des 2026
+pemabat;Pemalang–Batang;pemalang.*batang;53000;39.2;Katadata Des 2026
+batsem;Batang–Semarang;batang.*semarang;144500;75;Katadata Des 2026
+smgabc;Semarang ABC (dalam kota);semarang (seksi|section)|dalam kota semarang|semarang a\b|semarang b\b|semarang c\b;6000;24.8;Katadata Des 2026
+semsol;Semarang–Solo;semarang.*(solo|surakarta)|(solo|surakarta).*semarang;92000;72.6;Katadata Des 2026
+solngawi;Solo–Ngawi;(solo|surakarta).*ngawi|ngawi.*(solo|surakarta);163500;90.4;Katadata Des 2026
+ngawiker;Ngawi–Kertosono;ngawi.*kertosono|kertosono.*ngawi;102000;87;Katadata Des 2026
+kermoj;Kertosono–Mojokerto;kertosono.*mojokerto|mojokerto.*kertosono;55000;40.5;Katadata Des 2026
+sumo;Surabaya–Mojokerto;surabaya.*mojokerto|mojokerto.*surabaya|sumo;43500;36.3;Katadata Des 2026
