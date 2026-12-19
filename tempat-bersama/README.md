@@ -4,7 +4,7 @@ Daftar tempat dari pencarian internet yang dibagikan untuk semua pengguna TinyMa
 
 ## Cara utama: tombol Unggah di aplikasi (Google Sheet)
 
-Aplikasi mengirim file ekspor ke Google Sheet milik pemilik TinyMaps, tanpa login. Tiap Minggu
+Aplikasi mengirim file ekspor ke Google Sheet milik pemilik TinyMaps, tanpa login. Tiap malam
 workflow `shared-places` membaca sheet itu, menggabungkannya dengan file di folder ini, lalu
 menerbitkan `tempat-bersama.tmix`.
 
