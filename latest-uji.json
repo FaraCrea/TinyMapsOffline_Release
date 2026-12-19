@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "0.12.20-uji",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.20-uji.apk",
-  "sha256": "6132527b1b32eb6ae71ff0dbfd1e033414674737e0007b4ab16aa520b8521147",
-  "size": 862734,
-  "notes": "Versi uji (bukan rilis). Rincian RAM (ketuk angka RAM di peta), tombol Bersihkan memori, skala peta 75%, memori rute dilepas lebih cepat di head unit RAM kecil."
+  "versionCode": 56,
+  "versionName": "0.12.21-uji",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.21-uji.apk",
+  "sha256": "6c0e5ebaa9be7d398a5970f9416f991f0209e93502d931e5c15ec2f8c9b63adb",
+  "size": 863719,
+  "notes": "Versi uji (bukan rilis). Odometer lebih akurat (celah GPS, tikungan, chip GPS tanpa kecepatan), pulihkan cadangan lebih tahan, unduhan peta tidak mengulang saat ruang penuh, hasil cari tidak menghapus cabang berjauhan, tombol Dasbor tidak terpotong."
 }
