@@ -1,0 +1,12 @@
+name: upload-test
+on:
+  push:
+    paths: ['tools/test/**', '.github/workflows/upload-test.yml']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd tools/test && javac PostTest.java && java PostTest 'https://script.google.com/macros/s/AKfycbxT2qquL_FxqlE1sp1Z-jdHTdQUgoFRGWiyzlo8X052KewqPL7rUBb-cTFK9pdXhBoeHw/exec'
