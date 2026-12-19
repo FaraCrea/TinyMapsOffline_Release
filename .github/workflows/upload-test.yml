@@ -1,0 +1,12 @@
+name: upload-test
+on:
+  push:
+    paths: ['.github/workflows/upload-test.yml']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          echo "== info"; curl -fsSL "https://script.google.com/macros/s/AKfycbwsLdRkUo2B-RqOjZZhAnIuZgJ_KGbRc-Pmk0yJHwsbiEw1mWhVEBASIstrbJRZePeR/exec?info=1" | head -8
+          echo "== data lines"; curl -fsSL "https://script.google.com/macros/s/AKfycbwsLdRkUo2B-RqOjZZhAnIuZgJ_KGbRc-Pmk0yJHwsbiEw1mWhVEBASIstrbJRZePeR/exec" | wc -l
