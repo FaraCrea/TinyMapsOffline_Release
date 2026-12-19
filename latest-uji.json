@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "0.12.13-uji",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.13-uji.apk",
-  "sha256": "a828cc2ad95474b9eaf5cb9f444554665360f32c2c1f03e0215e37da3ff64352",
-  "size": 856117,
-  "notes": "Versi uji (bukan rilis). Kolom cari tol dan bookmark di atas keyboard, penjelasan Tempat bersama, Gabungkan dihapus, info sumber pencarian."
+  "versionCode": 49,
+  "versionName": "0.12.14-uji",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.14-uji.apk",
+  "sha256": "9ee71c1195aab2c38cd77a69873a8bd3dbb0f080076fc565fed78500638a04c9",
+  "size": 856963,
+  "notes": "Versi uji (bukan rilis). Simpan lalu unggah, perubahan tampil setelah data tol atau Tempat bersama diunduh, teks Tempat bersama lebih singkat."
 }
