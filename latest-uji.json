@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "0.12.11-uji",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.11-uji.apk",
-  "sha256": "d64b1719999dad0ed00831f716c1e51d65743dc300e155420f5d6232dce5dc52",
-  "size": 854908,
-  "notes": "Versi uji (bukan rilis). Perbaikan keluar sendiri (gambar yang sudah dibebaskan), bookmark dengan kolom cari, cari hanya yang cocok semua kata, hasil tanpa dobel, GPS dan RAM lebih jelas."
+  "versionCode": 47,
+  "versionName": "0.12.12-uji",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.12-uji.apk",
+  "sha256": "d459e5b77b799ce9a6aa492eabe3e9696a54551c09964ed277057c5502180e53",
+  "size": 855630,
+  "notes": "Versi uji (bukan rilis). Tombol Unggah ke Tempat bersama lebih mudah ditemukan, GPS dan RAM di samping tulisan OpenStreetMap, cari bookmark lewat ikon kaca pembesar."
 }
