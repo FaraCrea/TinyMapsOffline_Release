@@ -37,15 +37,15 @@ medbin;Medan–Binjai;medan\s*-\s*binjai;27500;16.7;Katadata 2026 (Tanjung Mulia
 belmera;Belawan–Medan–Tanjung Morawa;belmera|belawan;9000;30.7;Tribunnews Mar 2026
 baytem;Bayung Lencir–Tempino;bayung lencir;51500;32.6;Katadata 2026 (berlaku 21 Agu 2026)
 bengkulu;Bengkulu–Taba Penanjung;bengkulu\s*-\s*lubuklinggau|bengkulu\s*-\s*taba;23500;16.6;Katadata 2026
-cisumdawu;Cileunyi–Sumedang–Dawuan;cileunyi\s*-\s*sumedang|cisumdawu;78500;60.9;par.co.id 2026
+cisumdawu;Cileunyi–Sumedang–Dawuan;cileunyi\s*-\s*sumedang|cisumdawu;78500;60.9;Bisnis.com Mar 2026, par.co.id 2026
 cipularang;Cikampek–Purwakarta–Padalarang;cikampek\s*-\s*purwakarta|cipularang;45000;55.6;Tribunnews Mar 2026
 padaleunyi;Padalarang–Cileunyi;padalarang\s*-\s*cileunyi|padaleunyi;10500;34.3;Tribunnews Mar 2026
-soroja;Soreang–Pasirkoja;soreang|pasirkoja;8500;11.4;par.co.id 2026
+soroja;Soreang–Pasirkoja;soreang|pasirkoja;8500;11.4;Bisnis.com Mar 2026, par.co.id 2026
 jorr;Lingkar Luar Jakarta (JORR);lingkar luar jakarta|jorr;17000;59;Tribunnews Mar 2026 (tarif datar)
 dalkot;Dalam Kota Jakarta (Cawang–Pluit);cawang\s*-\s*pluit|dalam kota jakarta|lingkar dalam jakarta|wiyoto wiyono;11000;29.9;Tribunnews Mar 2026 (tarif datar)
 cinjag;Cinere–Jagorawi;cinere\s*-\s*jagorawi;15000;12.4;Tribunnews Mar 2026
-jagorawi;Jakarta–Bogor–Ciawi (Jagorawi);jakarta\s*-\s*bogor\s*-\s*ciawi|^jalan tol jagorawi$;7500;47.1;par.co.id 2026 (tarif datar)
-bocimi;Bogor–Ciawi–Sukabumi;ciawi\s*-\s*sukabumi;19000;25.4;par.co.id 2026
+jagorawi;Jakarta–Bogor–Ciawi (Jagorawi);jakarta\s*-\s*bogor\s*-\s*ciawi|^jalan tol jagorawi$;7500;47.1;Bisnis.com Mar 2026, par.co.id 2026 (tarif datar)
+bocimi;Bogor–Ciawi–Sukabumi;ciawi\s*-\s*sukabumi;36000;25.4;Bisnis.com Mar 2026 (par.co.id menyebut Rp19.000)
 sedyatmo;Prof. Sedyatmo (bandara);sedyatmo;8500;20.8;Tribunnews Mar 2026
 cibcil;Cibitung–Cilincing;cibitung\s*-\s*cilincing;69500;34.2;Tribunnews Mar 2026
 cimcib;Cimanggis–Cibitung;cimanggis\s*-\s*cibitung;54000;26.3;Tribunnews Mar 2026
@@ -56,7 +56,7 @@ serbal;Serpong–Balaraja (seksi 1);serpong\s*-\s*balaraja;13000;10;infotol.id (
 passer;Pondok Aren–Serpong;ulujami\s*-\s*serpong|pondok aren\s*-\s*serpong;9500;11.8;infotol.id
 desari;Depok–Antasari;depok\s*-\s*antasari;13500;11.1;astraotoshop.com 2026
 akspriok;Akses Tanjung Priok;akses tanjung priok;17000;11.3;infotol.id
-serpan;Serang–Panimbang;serang\s*-\s*panimbang;38000;50.3;par.co.id 2026
+serpan;Serang–Panimbang;serang\s*-\s*panimbang;38000;50.3;Bisnis.com Mar 2026, par.co.id 2026
 semdem;Semarang–Demak;semarang\s*-\s*demak;19000;15.3;infotol.id (Sayung–Demak)
 surgem;Surabaya–Gempol;surabaya\s*-\s*gempol;29000;42.4;Tribunnews Mar 2026 (Dupak–Waru, Waru–Porong, Porong–Gempol, Kejapanan–Gempol dijumlah)
 gempan;Gempol–Pandaan;gempol\s*-\s*pandaan;14500;13.1;Tribunnews Mar 2026
@@ -69,3 +69,6 @@ klbm;Krian–Legundi–Bunder–Manyar;krian;47500;28;infotol.id (relasi terjauh
 waruj;Waru–Juanda;waru\s*-\s*juanda;9500;13.9;infotol.id
 manbit;Manado–Bitung;manado\s*-\s*bitung;49000;40.7;Tribunnews Mar 2026
 balimandara;Bali Mandara;bali mandara;14000;18.9;Tribunnews Mar 2026 (Otomotifnet menyebut Rp13.000)
+becakayu;Bekasi–Cawang–Kampung Melayu (Becakayu);bekasi\s*-\s*cawang|becakayu;29000;15.1;Merdeka.com Agu 2025 (zona 4 Marga Jaya)
+borr;Lingkar Luar Bogor (BORR);lingkar luar bogor|bogor outer ring;16000;10.4;Kontan Apr 2025 (Sentul Selatan–Simpang Semplak)
+reformasi;Tol Reformasi Makassar;^jalan tol reformasi$;10500;5.4;auto2000.co.id Jul 2025 (gerbang Parangloe, sumber JTSE)
