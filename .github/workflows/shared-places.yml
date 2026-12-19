@@ -2,7 +2,7 @@ name: shared-places
 
 # Merges every .tsv in tempat-bersama/ (lists exported from TinyMaps) into tempat-bersama.tmix and
 # publishes it on the "data" release. Runs when a file is added there, and every Sunday to take in
-# what was sent from the app to the Google Sheet (repository variable TEMPAT_SHEET_URL).
+# what was sent from the app to the Google Sheet.
 on:
   workflow_dispatch:
   schedule:
@@ -24,7 +24,8 @@ jobs:
           python-version: '3.12'
       - name: Take in what the app sent to the Google Sheet
         env:
-          SHEET_URL: ${{ vars.TEMPAT_SHEET_URL }}
+          # The same address is in the app (Catalog.SHARED_UPLOAD_URL); a repository variable overrides it.
+          SHEET_URL: ${{ vars.TEMPAT_SHEET_URL || 'https://script.google.com/macros/s/AKfycbxT2qquL_FxqlE1sp1Z-jdHTdQUgoFRGWiyzlo8X052KewqPL7rUBb-cTFK9pdXhBoeHw/exec' }}
         run: |
           if [ -n "$SHEET_URL" ]; then
             curl -fsSL --retry 3 "$SHEET_URL" -o tempat-bersama/zz-google-sheet.tsv || echo "Sheet tidak terbaca, lewati"
