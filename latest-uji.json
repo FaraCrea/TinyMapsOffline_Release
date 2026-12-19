@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "0.12.10-uji",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.10-uji.apk",
-  "sha256": "986a6861f0a9021f2a3944cf91940a2f870b59554c6087caae884f0d9706cd34",
-  "size": 854538,
-  "notes": "Versi uji (bukan rilis). Tombol Unggah Tempat bersama aktif (tanpa login). Ditambah semua perubahan 0.12.9."
+  "versionCode": 46,
+  "versionName": "0.12.11-uji",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.11-uji.apk",
+  "sha256": "d64b1719999dad0ed00831f716c1e51d65743dc300e155420f5d6232dce5dc52",
+  "size": 854908,
+  "notes": "Versi uji (bukan rilis). Perbaikan keluar sendiri (gambar yang sudah dibebaskan), bookmark dengan kolom cari, cari hanya yang cocok semua kata, hasil tanpa dobel, GPS dan RAM lebih jelas."
 }
