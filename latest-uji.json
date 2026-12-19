@@ -1,0 +1,8 @@
+{
+  "versionCode": 40,
+  "versionName": "0.12.5-uji",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.5-uji.apk",
+  "sha256": "ce45828b7eb87565f311e7f1dd7b8e3e3a51f2938341543f2b5fef90365d5269",
+  "size": 842948,
+  "notes": "Versi uji (bukan rilis). Riwayat cari 5 terakhir, saluran pembaruan Uji, data tarif tol per ruas."
+}
