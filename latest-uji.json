@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "0.12.8-uji",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.8-uji.apk",
-  "sha256": "bc2d7c115b16975c64a20cc8e57ba4bfa26293fe5361ffba6c3355d070837315",
-  "size": 850814,
-  "notes": "Versi uji (bukan rilis). Bahasa suara hanya untuk TTS, daftar lengkap data tol, simpan daftar tempat langsung ke folder TinyMaps, jarak di atas waktu pada pilihan rute, peringatan peta dobel."
+  "versionCode": 44,
+  "versionName": "0.12.9-uji",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.9-uji.apk",
+  "sha256": "284895e94980c36ea7ad8bfee6f3c7acaa3f6a51db99b236cb55eee8cd6fa797",
+  "size": 852600,
+  "notes": "Versi uji (bukan rilis). Cari di daftar tol, kartu pilihan rute baru, GPS dan RAM di kiri bawah, setelan sembunyikan nama jalan di hasil cari, ekspor satu file."
 }
