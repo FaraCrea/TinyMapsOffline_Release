@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "0.12.26",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.26.apk",
-  "sha256": "48f3919ed84f2da78e1397436bc08c343df6f3f24e14d376f53313b61305fbb1",
-  "size": 865347,
-  "notes": "Versi 0.12: pilihan rute dengan biaya tol dan BBM, pencarian lebih tepat, tempat dari internet bisa dibagikan, unduhan data bisa dipilih, Setelan dirapikan, versi Google Play disiapkan."
+  "versionCode": 62,
+  "versionName": "0.12.27",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.27.apk",
+  "sha256": "e14e7fa4aa4b8442ddb265472ae62e7cf18a348060a4eebf9347d633e87cf62a",
+  "size": 869575,
+  "notes": "Versi 0.12.27: pencarian mengutamakan tempat yang paling cocok di dekatmu dan tetap ketemu walau salah 1 huruf, peringatan bila rute memutar jauh lewat kapal feri, unduh data rute 1 ketuk, suara panduan langsung bunyi, tulisan dan tombol lebih jelas."
 }
