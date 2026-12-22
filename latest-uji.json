@@ -1,8 +1,0 @@
-{
-  "versionCode": 60,
-  "versionName": "0.12.25-uji",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.25-uji.apk",
-  "sha256": "599f35f4abd49d9ce89b6719561d4e1bec312fb420703438777142777fcfc0a9",
-  "size": 865489,
-  "notes": "Versi uji (bukan rilis). Pengaturan Cara menggambar layar dihapus (selalu Normal). Tombol mode hemat RAM dihapus. Pilihan rute di awal bawaan di atas 20 km. Teks pengaturan ditulis ulang supaya lebih jelas."
-}
