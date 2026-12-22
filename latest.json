@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "0.11.2",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.11.2.apk",
-  "sha256": "031f4484058b8e11ad06f0419ae76f7fc642cfbc3095e20f4eacbed5f8832ca1",
-  "size": 806723,
-  "notes": "Versi final pra-rilis. Halaman Tentang & pembaruan dirombak: kartu identitas, bagian Pembaruan, Informasi, Perangkat, dan Diagnosa dengan kartu bergaris."
+  "versionCode": 61,
+  "versionName": "0.12.26",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.26.apk",
+  "sha256": "48f3919ed84f2da78e1397436bc08c343df6f3f24e14d376f53313b61305fbb1",
+  "size": 865347,
+  "notes": "Versi 0.12: pilihan rute dengan biaya tol dan BBM, pencarian lebih tepat, tempat dari internet bisa dibagikan, unduhan data bisa dipilih, Setelan dirapikan, versi Google Play disiapkan."
 }
