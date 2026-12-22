@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "0.12.27",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.27.apk",
-  "sha256": "e14e7fa4aa4b8442ddb265472ae62e7cf18a348060a4eebf9347d633e87cf62a",
-  "size": 869575,
-  "notes": "Versi 0.12.27: pencarian mengutamakan tempat yang paling cocok di dekatmu dan tetap ketemu walau salah 1 huruf, peringatan bila rute memutar jauh lewat kapal feri, unduh data rute 1 ketuk, suara panduan langsung bunyi, tulisan dan tombol lebih jelas."
+  "versionCode": 63,
+  "versionName": "0.12.28",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.28.apk",
+  "sha256": "7cb3a651dfa9628d217b76506ad8cdc5f1ca8b1c548020a7df75c1fbd3697bfa",
+  "size": 870641,
+  "notes": "Versi 0.12.28: rute jauh lewat Bali (Jakarta-Denpasar dan sejenisnya) kini bisa dihitung, pengingat istirahat untuk perjalanan jauh, peta tidak lagi berkotak abu-abu terang saat zoom (gelap di mode malam), opsi peta buram sementara saat zoom."
 }
