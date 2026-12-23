@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "0.12.28",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.28.apk",
-  "sha256": "7cb3a651dfa9628d217b76506ad8cdc5f1ca8b1c548020a7df75c1fbd3697bfa",
-  "size": 870641,
-  "notes": "Versi 0.12.28: rute jauh lewat Bali (Jakarta-Denpasar dan sejenisnya) kini bisa dihitung, pengingat istirahat untuk perjalanan jauh, peta tidak lagi berkotak abu-abu terang saat zoom (gelap di mode malam), opsi peta buram sementara saat zoom."
+  "versionCode": 64,
+  "versionName": "0.12.29",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.29.apk",
+  "sha256": "95d18b69fdd6a33f15346b4fcb4e79bb9a63421b078c76710dd84064e7159dc9",
+  "size": 871562,
+  "notes": "Versi 0.12.29: ukuran tampilan cukup satu pilihan, pilihan folder peta lebih sederhana, Kode HU di Setelan > Tentang."
 }
