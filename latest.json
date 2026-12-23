@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "0.12.29",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.29.apk",
-  "sha256": "95d18b69fdd6a33f15346b4fcb4e79bb9a63421b078c76710dd84064e7159dc9",
-  "size": 871562,
-  "notes": "Versi 0.12.29: ukuran tampilan cukup satu pilihan, pilihan folder peta lebih sederhana, Kode HU di Setelan > Tentang."
+  "versionCode": 65,
+  "versionName": "0.12.30",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.30.apk",
+  "sha256": "14dced0f069c688b445babc4833c3afdfc9b716d082b4500b7cefaa82c8602d8",
+  "size": 870870,
+  "notes": "Versi 0.12.30: tombol dan tulisan lebih mudah dibaca, teks lebih ringkas, dan perbaikan crash saat lokasi dibuka dari aplikasi lain."
 }
