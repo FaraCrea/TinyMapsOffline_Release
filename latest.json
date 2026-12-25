@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "0.12.30",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.30.apk",
-  "sha256": "14dced0f069c688b445babc4833c3afdfc9b716d082b4500b7cefaa82c8602d8",
-  "size": 870870,
-  "notes": "Versi 0.12.30: tombol dan tulisan lebih mudah dibaca, teks lebih ringkas, dan perbaikan crash saat lokasi dibuka dari aplikasi lain."
+  "versionCode": 66,
+  "versionName": "0.12.31",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.31.apk",
+  "sha256": "3f48cfe0ba85cd602c364fd26e258ba46ad70d4f6f4c2091e71ca8cebe08b18e",
+  "size": 872078,
+  "notes": "Versi 0.12.31: rute jauh tampil jauh lebih cepat, pilihan Zoom Tajam, keterangan sakelar lebih jelas, dan perbaikan tombol di layar tegak."
 }
