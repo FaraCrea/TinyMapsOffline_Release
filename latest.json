@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "0.12.31",
-  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.31.apk",
-  "sha256": "3f48cfe0ba85cd602c364fd26e258ba46ad70d4f6f4c2091e71ca8cebe08b18e",
-  "size": 872078,
-  "notes": "Versi 0.12.31: rute jauh tampil jauh lebih cepat, pilihan Zoom Tajam, keterangan sakelar lebih jelas, dan perbaikan tombol di layar tegak."
+  "versionCode": 67,
+  "versionName": "0.12.32",
+  "apk": "https://raw.githubusercontent.com/FaraCrea/TinyMapsOffline_Release/main/apk/TinyMaps-v0.12.32.apk",
+  "sha256": "506a477615bee9e8e5a25afdb6e94bf4085f137afa7f85d561222245d814adfb",
+  "size": 873274,
+  "notes": "Versi 0.12.32: cari masjid dan SPBU lebih cepat dan ada tanda loading, saat mengetik nama daerah langsung muncul."
 }
