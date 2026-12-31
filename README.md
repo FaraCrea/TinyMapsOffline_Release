@@ -2,7 +2,7 @@
 
 Peta offline ringan untuk head unit mobil murah (RAM kecil). Kode sumber: privat.
 
-Repo ini hanya berisi APK terbaru untuk head unit: `apk/TinyMaps-v0.12.28.apk` (0,9 MB), dan `latest.json` yang dibaca aplikasi untuk pembaruan otomatis. Versi lama tidak disediakan lagi.
+Repo ini hanya berisi APK terbaru untuk head unit: `apk/TinyMaps-v0.12.33.apk` (0,9 MB), dan `latest.json` yang dibaca aplikasi untuk pembaruan otomatis. Versi lama tidak disediakan lagi.
 Versi Google Play tidak diunduh dari sini.
 
 ## Cara pakai singkat
